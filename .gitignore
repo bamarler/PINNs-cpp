@@ -1,0 +1,9 @@
+build/
+*.o
+*.out
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+data/*.csv
+data/*.bin
